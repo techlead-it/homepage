@@ -49,7 +49,7 @@
     "typescript": "^7.0.2",
     "vite": "catalog:",
     "vite-plus": "catalog:",
-    "wrangler": "^4.169.0"
+    "wrangler": "^4.169.1"
   },
   "devEngines": {
     "runtime": [

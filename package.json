@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "@hono/valibot-validator": "^0.6.2",
-    "@hookform/resolvers": "^7.0.9",
+    "@hookform/resolvers": "^7.0.10",
     "@tailwindcss/typography": "^0.5.20",
     "github-markdown-css": "^5.9.0",
     "highlight.js": "^11.12.0",

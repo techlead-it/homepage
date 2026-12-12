@@ -7,10 +7,11 @@
   "scripts": {
     "dev": "vp dev",
     "postinstall": "wrangler types && vp fmt worker-configuration.d.ts --write",
-    "deploy": "vp build && wrangler deploy",
-    "cf:preview": "vp build && wrangler dev",
+    "deploy": "cf deploy",
+    "cf:preview": "cf dev",
     "types": "wrangler types",
-    "generate:og": "tsx scripts/generate-og-images.ts"
+    "generate:og": "tsx scripts/generate-og-images.ts",
+    "build": "cf build"
   },
   "dependencies": {
     "@hono/valibot-validator": "^0.6.2",
@@ -41,6 +42,7 @@
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.1",
+    "cf": "^1.1.0",
     "gray-matter": "^4.0.3",
     "jsdom": "^31.0.1",
     "lefthook": "^2.3.2",

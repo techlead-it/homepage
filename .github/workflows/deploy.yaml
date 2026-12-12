@@ -11,6 +11,7 @@ on:
       - "public/**"
       - "index.html"
       - "wrangler.jsonc"
+      - "cloudflare.config.ts"
       - "vite.config.ts"
       - "tsconfig*.json"
       - "package.json"
@@ -48,4 +49,4 @@ jobs:
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-        run: vp exec wrangler deploy
+        run: vp exec cf deploy --prebuilt

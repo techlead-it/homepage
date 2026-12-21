@@ -19,8 +19,8 @@ allowBuilds:
   workerd: true
   lefthook: true
 catalog:
-  vite: npm:@voidzero-dev/vite-plus-core@8.4.4000
-  vite-plus: 1.11.0
+  vite: npm:@voidzero-dev/vite-plus-core@8.4.4001
+  vite-plus: 1.11.1
 overrides:
   vite@*: "catalog:"
 peerDependencyRules:

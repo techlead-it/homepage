@@ -15,7 +15,7 @@
   },
   "dependencies": {
     "@hono/valibot-validator": "^0.6.3",
-    "@hookform/resolvers": "^7.0.35",
+    "@hookform/resolvers": "^7.0.37",
     "@tailwindcss/typography": "^0.5.20",
     "github-markdown-css": "^5.9.0",
     "highlight.js": "^11.13.0",
@@ -46,7 +46,7 @@
     "gray-matter": "^4.0.3",
     "jsdom": "^31.3.0",
     "lefthook": "^2.3.3",
-    "takumi-js": "^2.24.1",
+    "takumi-js": "^2.24.2",
     "tsx": "^4.23.16",
     "typescript": "^7.1.2",
     "vite": "catalog:",
